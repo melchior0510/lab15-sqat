@@ -22,11 +22,19 @@ public final class Calculator {
         return a * b;
     }
 
-    /** Бүхэл тооны хуваалт, бутархай хэсгийг 0 руу таслана. b == 0 бол IllegalArgumentException шиднэ. */
+    /** Бүхэл тооны хуваалт. b == 0 бол IllegalArgumentException шиднэ. */
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
         }
         return a / b;
+    }
+
+    /** a нь b-ийн хэдэн хувь болохыг буцаана. b == 0 бол 0 буцаана. */
+    public double percentOf(int a, int b) {
+        if (b == 0) {
+            return 0;
+        }
+        return a * 100.0 / b;
     }
 }
