@@ -22,7 +22,7 @@ public final class Calculator {
         return a * b;
     }
 
-    /** Бүхэл тооны хуваалт. b == 0 бол IllegalArgumentException шиднэ. */
+    /** Бүхэл тооны хуваалт, бутархай хэсгийг 0 руу таслана. b == 0 бол IllegalArgumentException шиднэ. */
     public int divide(int a, int b) {
         if (b == 0) {
             throw new IllegalArgumentException("0-д хуваах боломжгүй");
